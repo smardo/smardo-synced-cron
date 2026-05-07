@@ -1,8 +1,8 @@
 Package.describe({
-  name: 'akyma:synced-cron',
+  name: 'smardo:synced-cron',
   version: '3.0.2',
   summary: 'Define and run scheduled jobs across multiple servers (Meteor 3 async fork)',
-  git: 'https://github.com/akyma/synced-cron',
+  git: 'https://github.com/smardo/smardo-synced-cron',
 });
 
 Npm.depends({
