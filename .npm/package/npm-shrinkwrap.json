@@ -1,10 +1,13 @@
 {
-  "lockfileVersion": 4,
+  "lockfileVersion": 5,
   "dependencies": {
     "later": {
       "version": "1.2.0",
       "resolved": "https://registry.npmjs.org/later/-/later-1.2.0.tgz",
       "integrity": "sha512-Gi4c6JariwTigfAQLFCyWKKtyY5yzMZOdJdUH9Ori4FqQxQYDREvDRTu5N+jBM7hcnyEDMeYjhmRUTwLIjEMqA=="
     }
+  },
+  "meteorNpmDependencies": {
+    "later": "1.2.0"
   }
 }
